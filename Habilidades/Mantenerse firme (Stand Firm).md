@@ -1,0 +1,1 @@
+Cuando lo empujan puede elegir no ser empujado

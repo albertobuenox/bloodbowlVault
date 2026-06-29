@@ -1,0 +1,1 @@
+Puede repetir cualquier tirada de pase fallida

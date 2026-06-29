@@ -1,0 +1,1 @@
+1 vez por turno repite 1D6 forzar la marcha

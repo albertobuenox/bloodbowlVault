@@ -1,0 +1,1 @@
+Al placar y derribar o empujar a un portador siempre dejará caer el balón si esto sucede. Rebotará después de que se elija donde van a realizarse los desplazamientos e impulsos.

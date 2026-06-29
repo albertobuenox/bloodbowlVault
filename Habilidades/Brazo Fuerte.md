@@ -1,0 +1,1 @@
+Es combo con lanzar compañero. Añade +1 al chequeo de pase.

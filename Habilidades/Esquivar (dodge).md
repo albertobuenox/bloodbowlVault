@@ -1,0 +1,1 @@
+Repite chequeo de agilidad al Esquivar. También obliga a tirar de nuevo al rival cuando le sale Desequilibrado en heridas

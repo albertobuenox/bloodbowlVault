@@ -1,0 +1,1 @@
+A los jugadores para dar apoyo no pueden estar marcados. A los que tienen Guard no le afecta eso.

@@ -1,0 +1,1 @@
+Cuando es empujado es el jugador empujado el que elige en que casilla ponerse

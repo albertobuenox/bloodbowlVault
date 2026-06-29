@@ -1,0 +1,1 @@
+Cuando participe en una acción de placar en la que el resultado sea "ambos derribados" no es derribado (y el otro sí a no ser que tenga algun modificador)

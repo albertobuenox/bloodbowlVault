@@ -1,0 +1,1 @@
+Se abre paso al esquivando. Gracias a su fuerza tiene un +1 si tiene 3 o menos de fuerza o +2 si su fuerza es de 4 o +3 si su fuerza es de 5 o más

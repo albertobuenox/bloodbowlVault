@@ -1,0 +1,11 @@
+# Obsidian — estado local del editor
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Papelera de Obsidian
+.trash/

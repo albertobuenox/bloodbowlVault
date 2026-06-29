@@ -1,0 +1,1 @@
+Si hace placaje y sale ambos derribados. Puede rerollearlo

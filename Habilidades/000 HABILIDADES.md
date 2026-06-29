@@ -1,0 +1,39 @@
+AGILIDAD
+ - 001 [[Atrapar (Catch)]]
+ - 002 [[Echarse a un lado (Side-Step)]]
+ - 003 [[En pie de un salto (Jump up)]]
+ - 004 [[Esprintar (Sprint)]]
+ - 005 [[Esquivar (dodge)]]
+ - 006 [[Golpe a la carrera (Hit and run)]] (xFuria)
+ - 007 [[Pies Firmes (sure feet)]] (cEsprintar)
+ - 008 [[Placaje heroico]]
+ - 009 [[Proteger el cuero (Safe Pair of Hands)]]
+ - 010 [[Recepción Heroica (Diving Catch)]]
+ - 011 [[Romper defensas (Defensive)]]
+ - 012 [[Saltar (Leap)]] (xPogo Saltarín)
+FUERZA
+ - 013 [[Abrirse paso ( Break Tackle )]] (Jugadores de Fuerza esquivan bien)
+ - 014 [[Apartar (Grab)]] (xFuria)
+ - 015 [[Brazo Fuerte]]
+ - 016 [[Cabeza Dura (Thick skull)]]
+ - 017 [[Defensa (Guard)]] OP
+ - 018 [[Glpe Mortifero (Mighty Blow)]]
+ - 019 [[Imparable (juggernaut)]]
+ - 020 [[Llave de Brazo (Arm Bar)]] (Sirve para dar puntos de estrella)
+ - 021 [[Luchador (brawler)]]
+ - 022 [[Mantenerse firme (Stand Firm)]] (Contrarestado por furia porque le puede hacer varios ataques hasta tumbarlo)
+ - 023 [[Ojo de Halcón (Bullseye)]]
+ - 024 [[Placaje Multiple (Multiple Block)]] (Super útil para jugadores con mucha fuerza porque por defecto le baja 2 la fuerza al placar así)
+ - 025 [[Agallas (Dauntless)]] (Tiradas de agallas por placaje)
+ - 026 [[Equilibrio Firme (Steady Footing)]]
+ - 027 [[Forcejear (Wrestle)]] (Contraresta habilidades que mantienen en pie al enemigo cuando Ambos caen : PENDIENTE buscar estas habilidades)
+ - 028 [[Furia (Frenzy)]]
+ - 029 [[Manos seguras (Sure Hands)]] (Contraresta a quien tiene Robar el Balón Strip Ball)
+ - 030 [[Patada (Kick)]] (Sirve para patada inicial)
+ - 031 [[Placaje Defensivo (Tackle)]] (No se puede usar esquivar cuando los placadores defensivos placan)
+ - 032 [[Placar (Block)]] (no cae cuando Ambos Caen)
+ - 033 [[Profesional (Pro)]]
+ - 034 [[Provocar (taunt)]] (Cuando es movido, puede tirar del enemigo) (No funciona contra alguien que haya Echado Raices)
+ - 035 [[Robar Balón (strip ball)]]
+ - [[Zafarse (fend)]] (Lo contrario a Provocar, evita que el jugador le siga)
+MUTACIONES

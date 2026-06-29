@@ -1,0 +1,1 @@
+Este jugador podrá tener una casilla extra de forzar la marcha (hace combo con habilidades que permiten hacer tiradas extra en forzar la marcha)

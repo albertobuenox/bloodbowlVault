@@ -1,0 +1,1 @@
+Si saca una pifia en el pase continua con el balón y termina su activación, pero no el turno.
