@@ -29,7 +29,7 @@ Blood Bowl/
 | Sección | Estado |
 |---------|--------|
 | Habilidades (Agilidad + Fuerza) | 36 habilidades indexadas con enlaces |
-| Rasgos | Regeneración, Descomposición, Cabeza dura |
+| Rasgos | 11 rasgos (Regeneración, Descomposición, Cabeza dura, Animosidad, Arma secreta, Canijo, Chutar Compañero, Estúpido, Lanzar compañero, Mirada hipnótica, Sed de sangre) |
 | Cartas TCG — habilidades | 36 briefs de ilustración |
 | Cartas TCG — rasgos | 3 briefs de ilustración |
 | Cartas TCG — equipos | Carpeta reservada |
